@@ -1,0 +1,14 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+.vs/
+*.sln
+*.slnx
+.vsconfig
+/Content/Characters/
+/Tools/logs/
+/Tools/shots/
+/Tools/build.log
+__pycache__/

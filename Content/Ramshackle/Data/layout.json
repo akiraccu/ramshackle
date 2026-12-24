@@ -1,0 +1,77 @@
+{
+ "samples": 1009,
+ "cell_m": 2.0,
+ "sea_level": 0,
+ "places": [
+  {
+   "name": "Cinder Crown",
+   "x": -400,
+   "y": -400,
+   "radius": 46,
+   "ground": 143.8
+  },
+  {
+   "name": "Kettle Harbor",
+   "x": -255,
+   "y": 175,
+   "radius": 80,
+   "ground": 9.9
+  },
+  {
+   "name": "Lantern Row",
+   "x": -640,
+   "y": 60,
+   "radius": 85,
+   "ground": 26.3
+  },
+  {
+   "name": "Foundry Steps",
+   "x": -90,
+   "y": -560,
+   "radius": 80,
+   "ground": 23.1
+  },
+  {
+   "name": "Glasshouse Terraces",
+   "x": 270,
+   "y": -500,
+   "radius": 80,
+   "ground": 30.7
+  },
+  {
+   "name": "Windpump Flats",
+   "x": 590,
+   "y": -290,
+   "radius": 85,
+   "ground": 11.8
+  },
+  {
+   "name": "Saltpan Works",
+   "x": 640,
+   "y": 40,
+   "radius": 60,
+   "ground": 15.6
+  },
+  {
+   "name": "Rustwater Yard",
+   "x": -480,
+   "y": 420,
+   "radius": 80,
+   "ground": 27.1
+  },
+  {
+   "name": "Pinwheel Orchard",
+   "x": -170,
+   "y": 610,
+   "radius": 80,
+   "ground": 23.6
+  },
+  {
+   "name": "The Stub",
+   "x": 0,
+   "y": 10,
+   "radius": 38,
+   "ground": 22.8
+  }
+ ]
+}
